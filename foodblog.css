@@ -1,0 +1,127 @@
+#one {
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 1px solid black;
+}
+
+#two {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    padding-left: 100px;
+    font-size: 20px;
+    gap: 20px;
+    
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+#three {
+    width: 10%;
+    border-radius: 10px;
+
+}
+
+#four {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px
+}
+
+#five {
+    text-transform: capitalize;
+    font-size: 40px;
+    color: purple;
+    font-weight: bolder;
+
+}
+
+#mouu {
+    height: 55px;
+    width: 55px;
+}
+
+#six {
+    display: flex;
+    height: 75px;
+    margin-bottom: 60px;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    font-size: larger;
+    text-transform: capitalize;
+    border-bottom: 1px solid lightgray;
+
+}
+
+#seven {
+    height: 400px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+img {
+    width: 350px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+
+}
+
+#eight {
+    height: 400px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+h2 {
+    text-transform: capitalize;
+
+}
+
+p {
+    font-weight: lighter;
+}
+
+#ten {
+    width: 50px;
+    height: 50px;
+}
+
+#nine {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+    background-color: lightslategrey;
+}
+
+#eleven {
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    border-bottom: 1px solid black;
+    
+}
+h4{
+    font-weight: bolder;
+    font-size: larger;
+}
+.hru{
+    background-color: pink;
+    padding: 10px;
+    font-size: 30px;
+}
